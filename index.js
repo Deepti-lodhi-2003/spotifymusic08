@@ -9,3 +9,4 @@ import { name as appName } from './app.json';
 import { playbackServic } from './musicPlayerServices';
 
 AppRegistry.registerComponent(appName, () => App);
+TrackPlayer.registerPlaybackService(() => playbackServic);
